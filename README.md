@@ -7,6 +7,13 @@
 <h3 align="center">Fine-Grained Perception VLM: From Coordinate Generation to Region Reference</h3>
 
 <p align="center">
+  <a href="https://om-ai.com/en/vlx/seek/">Model overview</a> ·
+  <a href="https://platform.om-ai.com/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=vlx-seek">Try online</a> ·
+  <a href="https://github.com/om-ai-lab/VLX-Seek">GitHub</a> ·
+  <a href="https://om-ai-lab.github.io/2026_11_18_vlx_seek_1_6_en.html">Blog</a>
+</p>
+
+<p align="center">
   English | <a href="README_zh.md">中文</a>
 </p>
 

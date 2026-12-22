@@ -66,7 +66,7 @@ VLX-Seek 是一个面向端侧具身视觉的细粒度感知视觉语言模型�
   <tbody>
     <tr>
       <td align="center">
-        <img src="assets/WeChat.png" alt="VLX 微信社群二维码" width="220">
+        <img src="assets/WeChat_261222.png" alt="VLX 微信社群二维码" width="220">
       </td>
       <td align="center">
         <a href="https://discord.gg/SEVNjyXPef">

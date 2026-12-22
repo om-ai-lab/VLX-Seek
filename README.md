@@ -73,7 +73,7 @@ Join the VLX community to connect with developers, explore applications, share f
   <tbody>
     <tr>
       <td align="center">
-        <img src="assets/WeChat.png" alt="VLX official WeChat QR code" width="220">
+        <img src="assets/WeChat_261222.png" alt="VLX official WeChat QR code" width="220">
       </td>
       <td align="center">
         <a href="https://discord.gg/SEVNjyXPef">

@@ -31,10 +31,10 @@
   <a href="https://om-ai-lab.github.io/2026_07_06_vlx_seek_1_5_en.html">
     <img alt="VLX-Seek 1.5 blog" src="https://img.shields.io/badge/%F0%9F%93%9D%20VLX--Seek%201.5-Read%20Blog-2563eb">
   </a>
-  <a href="https://huggingface.co/blog/omlab/vlx-seek">
+  <a href="https://huggingface.co/blog/om-ai-lab/vlx-seek">
     <img alt="Hugging Face blog" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Read%20Blog-f9d54a">
   </a>
-  <a href="https://huggingface.co/omlab/VLX-Seek-1.5-10B">
+  <a href="https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B">
     <img alt="Hugging Face model" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-f9d54a">
   </a>
     <a href="https://modelscope.cn/models/Om_AI_Lab/VLX-Seek-1.5-10B">
@@ -88,7 +88,7 @@ For technical support, partnerships, and community inquiries, contact us at **[m
 
 ## Updates
 
-- **[2026-07-23]** 🔥🔥🔥 The inference code and model weights for **VLX-Seek 1.5-10B** are now open source. Checkpoint: [omlab/VLX-Seek-1.5-10B](https://huggingface.co/omlab/VLX-Seek-1.5-10B).
+- **[2026-07-23]** 🔥🔥🔥 The inference code and model weights for **VLX-Seek 1.5-10B** are now open source. Checkpoint: [om-ai-lab/VLX-Seek-1.5-10B](https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B).
 - **[2026-07-06]** [VLX-Seek 1.5](https://om-ai-lab.github.io/2026_07_06_vlx_seek_1_5_en.html) is released, bringing stronger fine-grained perception, faster inference, and improved rejection of absent targets for embodied scenarios.
 
 
@@ -126,7 +126,7 @@ VLX-Seek 1.5 is planned as a family of 0.6B, 3B, and 10B models. This repository
 
 | Model | Checkpoint | Status |
 | --- | --- | --- |
-| VLX-Seek 1.5-10B | [omlab/VLX-Seek-1.5-10B](https://huggingface.co/omlab/VLX-Seek-1.5-10B) | Released |
+| VLX-Seek 1.5-10B | [om-ai-lab/VLX-Seek-1.5-10B](https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B) | Released |
 
 
 
@@ -178,7 +178,7 @@ Set `VLX_SEEK_BACKEND=nvidia` or `ascend` to select hardware, or leave it as `au
 
 ## Model Weights
 
-The VLX-Seek 1.5-10B checkpoint is hosted on Hugging Face: [omlab/VLX-Seek-1.5-10B](https://huggingface.co/omlab/VLX-Seek-1.5-10B).
+The VLX-Seek 1.5-10B checkpoint is hosted on Hugging Face: [om-ai-lab/VLX-Seek-1.5-10B](https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B).
 
 ### Load from Hugging Face
 
@@ -186,7 +186,7 @@ The VLX-Seek main model can be loaded directly without a manual download:
 
 ```bash
 python inference.py \
-  --model-path omlab/VLX-Seek-1.5-10B \
+  --model-path om-ai-lab/VLX-Seek-1.5-10B \
   --image-path demo/demo_image.jpg \
   --task detection \
   --text "orange; apple"
@@ -201,7 +201,7 @@ In Python, you can also load the model with:
 ```python
 from vlx_seek_worker import VLXSeekWorker
 
-worker = VLXSeekWorker("omlab/VLX-Seek-1.5-10B")
+worker = VLXSeekWorker("om-ai-lab/VLX-Seek-1.5-10B")
 ```
 
 ### Download Locally
@@ -216,7 +216,7 @@ resources/
 
 Download links:
 
-- VLX-Seek 1.5-10B: [omlab/VLX-Seek-1.5-10B](https://huggingface.co/omlab/VLX-Seek-1.5-10B)
+- VLX-Seek 1.5-10B: [om-ai-lab/VLX-Seek-1.5-10B](https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B)
 - Region detector checkpoint: [WeDetect](https://huggingface.co/fushh7/WeDetect)
 
 Both paths can be overridden with `--model-path` and `--detector-checkpoint`.

@@ -24,10 +24,10 @@
   <a href="https://om-ai-lab.github.io/2026_07_06_vlx_seek_1_5_zh.html">
     <img alt="VLX-Seek 1.5 博客" src="https://img.shields.io/badge/%F0%9F%93%9D%20VLX--Seek%201.5-%E9%98%85%E8%AF%BB%E5%8D%9A%E5%AE%A2-2563eb">
   </a>
-  <a href="https://huggingface.co/blog/omlab/vlx-seek">
+  <a href="https://huggingface.co/blog/om-ai-lab/vlx-seek">
     <img alt="Hugging Face 博客" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-%E9%98%85%E8%AF%BB%E6%96%87%E7%AB%A0-f9d54a">
   </a>
-  <a href="https://huggingface.co/omlab/VLX-Seek-1.5-10B">
+  <a href="https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B">
     <img alt="Hugging Face 模型" src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-%E6%A8%A1%E5%9E%8B-f9d54a">
   </a>
   <a href="https://modelscope.cn/models/Om_AI_Lab/VLX-Seek-1.5-10B">
@@ -81,7 +81,7 @@ VLX-Seek 是一个面向端侧具身视觉的细粒度感知视觉语言模型�
 
 ## 更新
 
-- **[2026-07-23]** 🔥🔥🔥 **VLX-Seek 1.5-10B** 推理代码与模型权重现已开源，权重下载地址：[omlab/VLX-Seek-1.5-10B](https://huggingface.co/omlab/VLX-Seek-1.5-10B)。
+- **[2026-07-23]** 🔥🔥🔥 **VLX-Seek 1.5-10B** 推理代码与模型权重现已开源，权重下载地址：[om-ai-lab/VLX-Seek-1.5-10B](https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B)。
 - **[2026-07-06]** [VLX-Seek 1.5](https://om-ai-lab.github.io/2026_07_06_vlx_seek_1_5_zh.html) 正式发布，面向具身场景带来更强的细粒度感知、更快的推理速度，以及更可靠的缺失目标拒识能力。
 
 ## 项目概览
@@ -118,7 +118,7 @@ VLX-Seek 1.5 规划了 0.6B、3B 和 10B 三种模型规模。本仓库开源 **
 
 | 模型 | 权重 | 状态 |
 | --- | --- | --- |
-| VLX-Seek 1.5-10B | [omlab/VLX-Seek-1.5-10B](https://huggingface.co/omlab/VLX-Seek-1.5-10B) | 已开源 |
+| VLX-Seek 1.5-10B | [om-ai-lab/VLX-Seek-1.5-10B](https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B) | 已开源 |
 
 ### VLX-Seek 1.5 的主要更新
 
@@ -168,7 +168,7 @@ MPS 只能在 macOS 宿主机上使用。Docker 容器无法访问宿主机的 M
 
 ## 模型权重
 
-VLX-Seek 1.5-10B 权重已发布至 Hugging Face：[omlab/VLX-Seek-1.5-10B](https://huggingface.co/omlab/VLX-Seek-1.5-10B)。
+VLX-Seek 1.5-10B 权重已发布至 Hugging Face：[om-ai-lab/VLX-Seek-1.5-10B](https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B)。
 
 ### 从 Hugging Face 直接加载
 
@@ -176,7 +176,7 @@ VLX-Seek 主模型无需手动下载，可直接通过 Hugging Face 模型名加
 
 ```bash
 python inference.py \
-  --model-path omlab/VLX-Seek-1.5-10B \
+  --model-path om-ai-lab/VLX-Seek-1.5-10B \
   --image-path demo/demo_image.jpg \
   --task detection \
   --text "橘子; 苹果" \
@@ -192,7 +192,7 @@ python inference.py \
 ```python
 from vlx_seek_worker import VLXSeekWorker
 
-worker = VLXSeekWorker("omlab/VLX-Seek-1.5-10B")
+worker = VLXSeekWorker("om-ai-lab/VLX-Seek-1.5-10B")
 ```
 
 ### 下载到本地
@@ -207,7 +207,7 @@ resources/
 
 下载地址：
 
-- VLX-Seek 1.5-10B：[omlab/VLX-Seek-1.5-10B](https://huggingface.co/omlab/VLX-Seek-1.5-10B)
+- VLX-Seek 1.5-10B：[om-ai-lab/VLX-Seek-1.5-10B](https://huggingface.co/om-ai-lab/VLX-Seek-1.5-10B)
 - 候选区域生成模型：[WeDetect](https://huggingface.co/fushh7/WeDetect)
 
 也可以通过 `--model-path` 和 `--detector-checkpoint` 指定其他本地路径。
